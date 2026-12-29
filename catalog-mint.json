@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "group": "mint",
+  "generatedAt": "2026-12-29T04:43:09.349Z",
+  "checks": [
+    {
+      "carrier": "Mint",
+      "checkedAt": "2026-12-29T04:43:09.349Z",
+      "status": "partial",
+      "note": "Promotional price advertised; comparable full-term renewal rates not established, no rate stamped."
+    }
+  ],
+  "rates": []
+}
