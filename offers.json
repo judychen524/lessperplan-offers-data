@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T00:15:41.699Z",
+  "generatedAt": "2026-12-29T04:53:36.738Z",
   "checks": [
     {
       "carrier": "US",
@@ -10,9 +10,9 @@
     },
     {
       "carrier": "ATT",
-      "checkedAt": "2026-12-25T00:15:41.699Z",
-      "status": "checked",
-      "note": "Prepaid deals, BYOD and trial reviewed; multiline offers excluded."
+      "checkedAt": "2026-12-29T04:53:36.738Z",
+      "status": "partial",
+      "note": "Rechecked exact official Unlimited Ultra prepaid six-month promotion only; other offer records unchanged."
     },
     {
       "carrier": "Verizon",
@@ -34,9 +34,9 @@
     },
     {
       "carrier": "Visible",
-      "checkedAt": "2026-12-25T00:15:41.699Z",
+      "checkedAt": "2026-12-29T04:53:36.738Z",
       "status": "partial",
-      "note": "Monthly and annual codes reviewed; short trial not represented in whole-month feed."
+      "note": "Rechecked exact four official HOLIDAYHACK and BLACKFRIDAY terms; not a comprehensive audit."
     },
     {
       "carrier": "Tello",
@@ -46,9 +46,9 @@
     },
     {
       "carrier": "Cricket",
-      "checkedAt": "2026-12-25T00:15:41.699Z",
+      "checkedAt": "2026-12-29T04:53:36.738Z",
       "status": "partial",
-      "note": "Both multi-month deals reviewed; 14-day trial not modeled."
+      "note": "Rechecked official 3- and 12-month introductory multi-month plan terms; not a comprehensive audit."
     },
     {
       "carrier": "Metro",
@@ -140,9 +140,9 @@
       "billingMonths": 1,
       "renewalCents": 2500,
       "renewalMonths": 1,
-      "eligibility": "New members; monthly service only. Maintain eligible uninterrupted service; switching to a lower tier or canceling ends discount. Renewal at then-current rate.",
+      "eligibility": "New members on monthly service; use HOLIDAYHACK at checkout. Maintain eligible uninterrupted service for discount period. Lower tier, cancellation or suspension ends benefit. Current regular rate shown; then-market rate applies after promotion.",
       "source": "https://www.visible.com/m/deals",
-      "verifiedAt": "2026-12-25T00:15:41.699Z",
+      "verifiedAt": "2026-12-29T04:53:36.738Z",
       "expiresAt": null,
       "code": "HOLIDAYHACK",
       "priceKind": "direct",
@@ -158,9 +158,9 @@
       "billingMonths": 1,
       "renewalCents": 3500,
       "renewalMonths": 1,
-      "eligibility": "New members; monthly service only. Maintain eligible uninterrupted service; switching to a lower tier or canceling ends discount. Renewal at then-current rate.",
+      "eligibility": "New members on monthly service; use HOLIDAYHACK at checkout. Maintain eligible uninterrupted service for discount period. Lower tier, cancellation or suspension ends benefit. Current regular rate shown; then-market rate applies after promotion.",
       "source": "https://www.visible.com/m/deals",
-      "verifiedAt": "2026-12-25T00:15:41.699Z",
+      "verifiedAt": "2026-12-29T04:53:36.738Z",
       "expiresAt": null,
       "code": "HOLIDAYHACK",
       "priceKind": "direct",
@@ -176,9 +176,9 @@
       "billingMonths": 1,
       "renewalCents": 4500,
       "renewalMonths": 1,
-      "eligibility": "New members; monthly service only. Maintain eligible uninterrupted service; switching to a lower tier or canceling ends discount. Renewal at then-current rate.",
+      "eligibility": "New members on monthly service; use HOLIDAYHACK at checkout. Maintain eligible uninterrupted service for discount period. Lower tier, cancellation or suspension ends benefit. Current regular rate shown; then-market rate applies after promotion.",
       "source": "https://www.visible.com/m/deals",
-      "verifiedAt": "2026-12-25T00:15:41.699Z",
+      "verifiedAt": "2026-12-29T04:53:36.738Z",
       "expiresAt": null,
       "code": "HOLIDAYHACK",
       "priceKind": "direct",
@@ -428,9 +428,9 @@
       "billingMonths": 12,
       "renewalCents": 30000,
       "renewalMonths": 12,
-      "eligibility": "New single-line account with unlocked compatible BYOD; $180 prepaid. Advertised to end January 7, 2027; cutoff time unspecified. Current same-term renewal $300; network congestion may slow data.",
-      "source": "https://www.cricketwireless.com/l/cyber-monday",
-      "verifiedAt": "2026-12-25T00:15:41.699Z",
+      "eligibility": "New single-line online account with compatible BYOD. $180 prepaid for the first 12 months. Current standard annual rate $300; then-prevailing rate applies. No hotspot; speeds may slow in congestion.",
+      "source": "https://www.cricketwireless.com/cell-phone-plans/3-month-unlimited",
+      "verifiedAt": "2026-12-29T04:53:36.738Z",
       "expiresAt": null,
       "code": null,
       "priceKind": "direct",
@@ -520,7 +520,7 @@
       "renewalMonths": 12,
       "eligibility": "New members; $225 at signup and again each year for years 2 and 3 if eligible. Regular annual rate thereafter; discount ends on cancellation, suspension, or downgrade.",
       "source": "https://www.visible.com/m/deals",
-      "verifiedAt": "2026-12-25T00:15:41.699Z",
+      "verifiedAt": "2026-12-29T04:53:36.738Z",
       "expiresAt": null,
       "code": "BLACKFRIDAY",
       "priceKind": "direct",
@@ -538,7 +538,7 @@
       "renewalMonths": 3,
       "eligibility": "New single-line online account with compatible BYOD; no hotspot; $45 prepaid. Current same-term renewal $120; other terms available.",
       "source": "https://www.cricketwireless.com/cell-phone-plans/3-month-unlimited",
-      "verifiedAt": "2026-12-25T00:15:41.699Z",
+      "verifiedAt": "2026-12-29T04:53:36.738Z",
       "expiresAt": null,
       "code": null,
       "priceKind": "direct",
@@ -556,7 +556,7 @@
       "renewalMonths": 1,
       "eligibility": "Online only, new single line; $45 per month for six months then $60 per month; taxes and fees extra.",
       "source": "https://www.att.com/prepaid/5g/",
-      "verifiedAt": "2026-12-25T00:15:41.699Z",
+      "verifiedAt": "2026-12-29T04:53:36.738Z",
       "expiresAt": null,
       "code": null,
       "priceKind": "direct",
