@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "group": "value",
+  "generatedAt": "2026-12-29T04:43:09.349Z",
+  "checks": [
+    {
+      "carrier": "US",
+      "checkedAt": "2026-12-29T04:43:09.349Z",
+      "status": "partial",
+      "note": "Plan offers surfaced, but the exact ongoing billing terms were not independently reconciled."
+    },
+    {
+      "carrier": "Visible",
+      "checkedAt": "2026-12-29T04:43:09.349Z",
+      "status": "checked",
+      "note": "Three standard single-line regular monthly rates located; promotional and other terms not reverified."
+    },
+    {
+      "carrier": "Tello",
+      "checkedAt": "2026-12-29T04:43:09.349Z",
+      "status": "checked",
+      "note": "Four standard single-line regular rates located; recurring Max price separated from introduction."
+    }
+  ],
+  "rates": [
+    {
+      "planId": "Tello-Everyday",
+      "pricingId": "Tello-Everyday:1:standard",
+      "carrier": "Tello",
+      "planName": "Everyday",
+      "billingMonths": 1,
+      "billingDays": 30,
+      "dataLabel": "10 GB",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T04:43:09.349Z",
+      "source": "https://tello.com/buy/custom_plans?plan=10000-unlimited",
+      "evidence": "Official Tello plans show 10 GB service at $15 per recurring 30-day cycle, excluding promotional rates.",
+      "fields": {
+        "regular_cycle_cents": 1500
+      }
+    },
+    {
+      "planId": "Tello-Max",
+      "pricingId": "Tello-Max:1:standard",
+      "carrier": "Tello",
+      "planName": "Max",
+      "billingMonths": 1,
+      "billingDays": 30,
+      "dataLabel": "Unlimited",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T04:43:09.349Z",
+      "source": "https://tello.com/buy/custom_plans?plan=10000-unlimited",
+      "evidence": "Official Tello plans show unlimited service at $25 per recurring 30-day cycle; introductory pricing is separate and the offer renews at $25.",
+      "fields": {
+        "regular_cycle_cents": 2500,
+        "renewal_cycle_cents": 2500
+      }
+    },
+    {
+      "planId": "Tello-Power",
+      "pricingId": "Tello-Power:1:standard",
+      "carrier": "Tello",
+      "planName": "Power",
+      "billingMonths": 1,
+      "billingDays": 30,
+      "dataLabel": "20 GB",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T04:43:09.349Z",
+      "source": "https://tello.com/buy/custom_plans?plan=10000-unlimited",
+      "evidence": "Official Tello plans show 20 GB service at $20 per recurring 30-day cycle, excluding promotional rates.",
+      "fields": {
+        "regular_cycle_cents": 2000
+      }
+    },
+    {
+      "planId": "Tello-Starter",
+      "pricingId": "Tello-Starter:1:standard",
+      "carrier": "Tello",
+      "planName": "Starter",
+      "billingMonths": 1,
+      "billingDays": 30,
+      "dataLabel": "2 GB",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T04:43:09.349Z",
+      "source": "https://tello.com/buy/custom_plans?plan=10000-unlimited",
+      "evidence": "Official Tello plans show 2 GB service at $10 per recurring 30-day cycle, excluding promotional rates.",
+      "fields": {
+        "regular_cycle_cents": 1000
+      }
+    },
+    {
+      "planId": "Visible-Visible",
+      "pricingId": "Visible-Visible:1:standard",
+      "carrier": "Visible",
+      "planName": "Visible",
+      "billingMonths": 1,
+      "billingDays": null,
+      "dataLabel": "Unlimited",
+      "network": "Verizon",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 1,
+      "observedAt": "2026-12-29T04:43:09.349Z",
+      "source": "https://www.visible.com/buy/plans",
+      "evidence": "Official plan comparison lists the standard single-line monthly service rate of $25, taxes included, separate from promotional discounts.",
+      "fields": {
+        "regular_cycle_cents": 2500
+      }
+    },
+    {
+      "planId": "Visible-Visible+",
+      "pricingId": "Visible-Visible+:1:standard",
+      "carrier": "Visible",
+      "planName": "Visible+",
+      "billingMonths": 1,
+      "billingDays": null,
+      "dataLabel": "Unlimited",
+      "network": "Verizon",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 1,
+      "observedAt": "2026-12-29T04:43:09.349Z",
+      "source": "https://www.visible.com/buy/plans",
+      "evidence": "Official plan comparison lists the standard single-line monthly service rate of $35, taxes included, separate from promotional discounts.",
+      "fields": {
+        "regular_cycle_cents": 3500
+      }
+    },
+    {
+      "planId": "Visible-Visible+-Pro",
+      "pricingId": "Visible-Visible+-Pro:1:standard",
+      "carrier": "Visible",
+      "planName": "Visible+ Pro",
+      "billingMonths": 1,
+      "billingDays": null,
+      "dataLabel": "Unlimited",
+      "network": "Verizon",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 1,
+      "observedAt": "2026-12-29T04:43:09.349Z",
+      "source": "https://www.visible.com/buy/plans",
+      "evidence": "Official plan comparison lists the standard single-line monthly service rate of $45, taxes included, separate from promotional discounts.",
+      "fields": {
+        "regular_cycle_cents": 4500
+      }
+    }
+  ]
+}
