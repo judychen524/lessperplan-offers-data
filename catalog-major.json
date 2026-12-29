@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "group": "major",
+  "generatedAt": null,
+  "checks": [
+    {
+      "carrier": "ATT",
+      "checkedAt": null,
+      "status": "unavailable",
+      "note": "Initial rate reconciliation not completed; next daily run will check official terms."
+    },
+    {
+      "carrier": "Verizon",
+      "checkedAt": null,
+      "status": "unavailable",
+      "note": "Initial rate reconciliation not completed; next daily run will check official terms."
+    },
+    {
+      "carrier": "TM",
+      "checkedAt": null,
+      "status": "unavailable",
+      "note": "Initial rate reconciliation not completed; next daily run will check official terms."
+    },
+    {
+      "carrier": "Xfinity",
+      "checkedAt": null,
+      "status": "unavailable",
+      "note": "Initial rate reconciliation not completed; next daily run will check official terms."
+    }
+  ],
+  "rates": []
+}
