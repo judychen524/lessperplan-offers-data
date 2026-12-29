@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "group": "other",
+  "generatedAt": "2026-12-29T04:43:09.349Z",
+  "checks": [
+    {
+      "carrier": "Cricket",
+      "checkedAt": "2026-12-29T04:43:09.349Z",
+      "status": "partial",
+      "note": "Advertised plan has new-line and AutoPay conditions not matched to the current catalog identity."
+    },
+    {
+      "carrier": "Metro",
+      "checkedAt": null,
+      "status": "unavailable",
+      "note": "Initial rate reconciliation not completed; next daily run will check exact BYOD and AutoPay terms."
+    },
+    {
+      "carrier": "Straight",
+      "checkedAt": "2026-12-29T04:43:09.349Z",
+      "status": "checked",
+      "note": "Standard Bronze rate located; no unrelated terms asserted."
+    },
+    {
+      "carrier": "Fi",
+      "checkedAt": "2026-12-29T04:43:09.349Z",
+      "status": "checked",
+      "note": "Three standard single-line monthly rates located; promotions excluded."
+    }
+  ],
+  "rates": [
+    {
+      "planId": "Fi-Unlimited-Essentials",
+      "pricingId": "Fi-Unlimited-Essentials:1:standard",
+      "carrier": "Fi",
+      "planName": "Unlimited Essentials",
+      "billingMonths": 1,
+      "billingDays": null,
+      "dataLabel": "Unlimited",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T04:43:09.349Z",
+      "source": "https://fi.google.com/about",
+      "evidence": "Official Google Fi plan comparison lists this unlimited tier at $35 per month for one line before taxes, excluding promotional offers.",
+      "fields": {
+        "regular_cycle_cents": 3500
+      }
+    },
+    {
+      "planId": "Fi-Unlimited-Premium",
+      "pricingId": "Fi-Unlimited-Premium:1:standard",
+      "carrier": "Fi",
+      "planName": "Unlimited Premium",
+      "billingMonths": 1,
+      "billingDays": null,
+      "dataLabel": "Unlimited",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T04:43:09.349Z",
+      "source": "https://fi.google.com/about",
+      "evidence": "Official Google Fi plan comparison lists this unlimited tier at $65 per month for one line before taxes, excluding promotional offers.",
+      "fields": {
+        "regular_cycle_cents": 6500
+      }
+    },
+    {
+      "planId": "Fi-Unlimited-Standard",
+      "pricingId": "Fi-Unlimited-Standard:1:standard",
+      "carrier": "Fi",
+      "planName": "Unlimited Standard",
+      "billingMonths": 1,
+      "billingDays": null,
+      "dataLabel": "Unlimited",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T04:43:09.349Z",
+      "source": "https://fi.google.com/about",
+      "evidence": "Official Google Fi plan comparison lists this unlimited tier at $50 per month for one line before taxes, excluding promotional offers.",
+      "fields": {
+        "regular_cycle_cents": 5000
+      }
+    },
+    {
+      "planId": "Straight-Bronze-1mo",
+      "pricingId": "Straight-Bronze-1mo:1:standard",
+      "carrier": "Straight",
+      "planName": "Bronze",
+      "billingMonths": 1,
+      "billingDays": 30,
+      "dataLabel": "10 GB",
+      "network": "Verizon",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": null,
+      "observedAt": "2026-12-29T04:43:09.349Z",
+      "source": "https://www.straighttalk.com/all-plans/bronze-unlimited-no-contract",
+      "evidence": "Official Bronze single-line plan lists the regular $35 price for 30 days with 10 GB high-speed data, separate from promotional pricing.",
+      "fields": {
+        "regular_cycle_cents": 3500
+      }
+    }
+  ]
+}
