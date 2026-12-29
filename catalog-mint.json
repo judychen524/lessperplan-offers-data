@@ -1,14 +1,279 @@
 {
   "version": 1,
   "group": "mint",
-  "generatedAt": "2026-12-29T04:43:09.349Z",
+  "generatedAt": "2026-12-29T12:46:07.438Z",
   "checks": [
     {
       "carrier": "Mint",
-      "checkedAt": "2026-12-29T04:43:09.349Z",
-      "status": "partial",
-      "note": "Promotional price advertised; comparable full-term renewal rates not established, no rate stamped."
+      "checkedAt": "2026-12-29T12:46:07.438Z",
+      "status": "checked",
+      "note": "All 12 standard individual renewal cycle payments verified from official tier-specific renewal tables; broadband labels and network FAQ reviewed. Introductory pricing excluded."
     }
   ],
-  "rates": []
+  "rates": [
+    {
+      "planId": "Mint-17-GB",
+      "pricingId": "Mint-17-GB:1:standard",
+      "carrier": "Mint",
+      "planName": "17 GB",
+      "billingMonths": 12,
+      "billingDays": null,
+      "dataLabel": "17 GB",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T12:46:07.438Z",
+      "source": "https://www.mintmobile.com/phone-plans/12-month-plans/?selected=MINT-MEDIUM-12&simtype=psim",
+      "evidence": "Mint's individual 17 GB plan renewal table specifies $20 per month and a $240 payment covering 12 months. This is the full-price renewal term, not the new-customer discount; taxes and fees are additional.",
+      "fields": {
+        "regular_cycle_cents": 24000,
+        "renewal_cycle_cents": 24000,
+        "upfront_payment_cents": 24000
+      }
+    },
+    {
+      "planId": "Mint-17-GB-3mo",
+      "pricingId": "Mint-17-GB-3mo:1:standard",
+      "carrier": "Mint",
+      "planName": "17 GB",
+      "billingMonths": 3,
+      "billingDays": null,
+      "dataLabel": "17 GB",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T12:46:07.438Z",
+      "source": "https://www.mintmobile.com/phone-plans/12-month-plans/?selected=MINT-MEDIUM-12&simtype=psim",
+      "evidence": "Mint's individual 17 GB plan renewal table specifies $35 per month and a $105 payment covering 3 months. This is the full-price renewal term, not the new-customer discount; taxes and fees are additional.",
+      "fields": {
+        "regular_cycle_cents": 10500,
+        "renewal_cycle_cents": 10500,
+        "upfront_payment_cents": 10500
+      }
+    },
+    {
+      "planId": "Mint-17-GB-6mo",
+      "pricingId": "Mint-17-GB-6mo:1:standard",
+      "carrier": "Mint",
+      "planName": "17 GB",
+      "billingMonths": 6,
+      "billingDays": null,
+      "dataLabel": "17 GB",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T12:46:07.438Z",
+      "source": "https://www.mintmobile.com/phone-plans/12-month-plans/?selected=MINT-MEDIUM-12&simtype=psim",
+      "evidence": "Mint's individual 17 GB plan renewal table specifies $25 per month and a $150 payment covering 6 months. This is the full-price renewal term, not the new-customer discount; taxes and fees are additional.",
+      "fields": {
+        "regular_cycle_cents": 15000,
+        "renewal_cycle_cents": 15000,
+        "upfront_payment_cents": 15000
+      }
+    },
+    {
+      "planId": "Mint-23-GB",
+      "pricingId": "Mint-23-GB:1:standard",
+      "carrier": "Mint",
+      "planName": "23 GB",
+      "billingMonths": 12,
+      "billingDays": null,
+      "dataLabel": "23 GB",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T12:46:07.438Z",
+      "source": "https://www.mintmobile.com/phone-plans/3-month-plans/?selected=MINT-LARGE-03",
+      "evidence": "Mint's individual 23 GB plan renewal table specifies $25 per month and a $300 payment covering 12 months. This is the full-price renewal term, not the new-customer discount; taxes and fees are additional.",
+      "fields": {
+        "regular_cycle_cents": 30000,
+        "renewal_cycle_cents": 30000,
+        "upfront_payment_cents": 30000
+      }
+    },
+    {
+      "planId": "Mint-23-GB-3mo",
+      "pricingId": "Mint-23-GB-3mo:1:standard",
+      "carrier": "Mint",
+      "planName": "23 GB",
+      "billingMonths": 3,
+      "billingDays": null,
+      "dataLabel": "23 GB",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T12:46:07.438Z",
+      "source": "https://www.mintmobile.com/phone-plans/3-month-plans/?selected=MINT-LARGE-03",
+      "evidence": "Mint's individual 23 GB plan renewal table specifies $45 per month and a $135 payment covering 3 months. This is the full-price renewal term, not the new-customer discount; taxes and fees are additional.",
+      "fields": {
+        "regular_cycle_cents": 13500,
+        "renewal_cycle_cents": 13500,
+        "upfront_payment_cents": 13500
+      }
+    },
+    {
+      "planId": "Mint-23-GB-6mo",
+      "pricingId": "Mint-23-GB-6mo:1:standard",
+      "carrier": "Mint",
+      "planName": "23 GB",
+      "billingMonths": 6,
+      "billingDays": null,
+      "dataLabel": "23 GB",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T12:46:07.438Z",
+      "source": "https://www.mintmobile.com/phone-plans/3-month-plans/?selected=MINT-LARGE-03",
+      "evidence": "Mint's individual 23 GB plan renewal table specifies $35 per month and a $210 payment covering 6 months. This is the full-price renewal term, not the new-customer discount; taxes and fees are additional.",
+      "fields": {
+        "regular_cycle_cents": 21000,
+        "renewal_cycle_cents": 21000,
+        "upfront_payment_cents": 21000
+      }
+    },
+    {
+      "planId": "Mint-6-GB",
+      "pricingId": "Mint-6-GB:1:standard",
+      "carrier": "Mint",
+      "planName": "6 GB",
+      "billingMonths": 12,
+      "billingDays": null,
+      "dataLabel": "6 GB",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T12:46:07.438Z",
+      "source": "https://www.mintmobile.com/phone-plans/12-month-plans/?selected=MINT-SMALL-12",
+      "evidence": "Mint's individual 6 GB plan renewal table specifies $15 per month and a $180 payment covering 12 months. This is the full-price renewal term, not the new-customer discount; taxes and fees are additional.",
+      "fields": {
+        "regular_cycle_cents": 18000,
+        "renewal_cycle_cents": 18000,
+        "upfront_payment_cents": 18000
+      }
+    },
+    {
+      "planId": "Mint-6-GB-3mo",
+      "pricingId": "Mint-6-GB-3mo:1:standard",
+      "carrier": "Mint",
+      "planName": "6 GB",
+      "billingMonths": 3,
+      "billingDays": null,
+      "dataLabel": "6 GB",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T12:46:07.438Z",
+      "source": "https://www.mintmobile.com/phone-plans/12-month-plans/?selected=MINT-SMALL-12",
+      "evidence": "Mint's individual 6 GB plan renewal table specifies $25 per month and a $75 payment covering 3 months. This is the full-price renewal term, not the new-customer discount; taxes and fees are additional.",
+      "fields": {
+        "regular_cycle_cents": 7500,
+        "renewal_cycle_cents": 7500,
+        "upfront_payment_cents": 7500
+      }
+    },
+    {
+      "planId": "Mint-6-GB-6mo",
+      "pricingId": "Mint-6-GB-6mo:1:standard",
+      "carrier": "Mint",
+      "planName": "6 GB",
+      "billingMonths": 6,
+      "billingDays": null,
+      "dataLabel": "6 GB",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T12:46:07.438Z",
+      "source": "https://www.mintmobile.com/phone-plans/12-month-plans/?selected=MINT-SMALL-12",
+      "evidence": "Mint's individual 6 GB plan renewal table specifies $20 per month and a $120 payment covering 6 months. This is the full-price renewal term, not the new-customer discount; taxes and fees are additional.",
+      "fields": {
+        "regular_cycle_cents": 12000,
+        "renewal_cycle_cents": 12000,
+        "upfront_payment_cents": 12000
+      }
+    },
+    {
+      "planId": "Mint-Unlimited",
+      "pricingId": "Mint-Unlimited:1:standard",
+      "carrier": "Mint",
+      "planName": "Unlimited",
+      "billingMonths": 12,
+      "billingDays": null,
+      "dataLabel": "Unlimited",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T12:46:07.438Z",
+      "source": "https://www.mintmobile.com/phone-plans/12-month-plans/?selected=MINT-UNLIMITED-12&simtype=psim",
+      "evidence": "Mint's individual Unlimited plan renewal table specifies $30 per month and a $360 payment covering 12 months. This is the full-price renewal term, not the new-customer discount; taxes and fees are additional.",
+      "fields": {
+        "regular_cycle_cents": 36000,
+        "renewal_cycle_cents": 36000,
+        "upfront_payment_cents": 36000
+      }
+    },
+    {
+      "planId": "Mint-Unlimited-3mo",
+      "pricingId": "Mint-Unlimited-3mo:1:standard",
+      "carrier": "Mint",
+      "planName": "Unlimited",
+      "billingMonths": 3,
+      "billingDays": null,
+      "dataLabel": "Unlimited",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T12:46:07.438Z",
+      "source": "https://www.mintmobile.com/phone-plans/12-month-plans/?selected=MINT-UNLIMITED-12&simtype=psim",
+      "evidence": "Mint's individual Unlimited plan renewal table specifies $40 per month and a $120 payment covering 3 months. This is the full-price renewal term, not the new-customer discount; taxes and fees are additional.",
+      "fields": {
+        "regular_cycle_cents": 12000,
+        "renewal_cycle_cents": 12000,
+        "upfront_payment_cents": 12000
+      }
+    },
+    {
+      "planId": "Mint-Unlimited-6mo",
+      "pricingId": "Mint-Unlimited-6mo:1:standard",
+      "carrier": "Mint",
+      "planName": "Unlimited",
+      "billingMonths": 6,
+      "billingDays": null,
+      "dataLabel": "Unlimited",
+      "network": "T-Mobile",
+      "planEligibility": null,
+      "priceEligibility": null,
+      "requirement": null,
+      "taxesIncluded": 0,
+      "observedAt": "2026-12-29T12:46:07.438Z",
+      "source": "https://www.mintmobile.com/phone-plans/12-month-plans/?selected=MINT-UNLIMITED-12&simtype=psim",
+      "evidence": "Mint's individual Unlimited plan renewal table specifies $35 per month and a $210 payment covering 6 months. This is the full-price renewal term, not the new-customer discount; taxes and fees are additional.",
+      "fields": {
+        "regular_cycle_cents": 21000,
+        "renewal_cycle_cents": 21000,
+        "upfront_payment_cents": 21000
+      }
+    }
+  ]
 }
