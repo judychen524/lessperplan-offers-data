@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T04:53:36.738Z",
+  "generatedAt": "2026-12-30T21:46:15.660Z",
   "checks": [
     {
       "carrier": "US",
@@ -73,6 +73,12 @@
       "checkedAt": "2026-12-25T00:15:41.699Z",
       "status": "partial",
       "note": "Pixel service credit terms and rates reviewed; seven-day trial not modeled."
+    },
+    {
+      "carrier": "Total",
+      "checkedAt": "2026-12-30T21:46:15.660Z",
+      "status": "partial",
+      "note": "Official smartphone and BYO price/terms checked; one single-line service promotion verified; other channels not exhaustively reviewed."
     }
   ],
   "offers": [
@@ -705,6 +711,24 @@
       "code": null,
       "priceKind": "direct",
       "taxesIncluded": false
+    },
+    {
+      "id": "total-max-5g-byo-20",
+      "carrier": "Total",
+      "plan": "Total Max 5G BYO",
+      "monthlyCents": 2000,
+      "upfrontCents": 3000,
+      "durationMonths": 60,
+      "billingMonths": 1,
+      "renewalCents": null,
+      "renewalMonths": null,
+      "eligibility": "New customers with a compatible unlocked phone and SIM; one offer per account. Pay $30 for month one, then $20 monthly with Auto Pay from the month after enrollment. Carrier may cancel offer after five consecutive years; the separate base-plan price guarantee excludes promotional and Auto Pay discounts. No post-offer price specified.",
+      "source": "https://www.totalwireless.com/m/byop",
+      "verifiedAt": "2026-12-30T21:46:15.660Z",
+      "expiresAt": null,
+      "code": null,
+      "priceKind": "direct",
+      "taxesIncluded": true
     }
   ]
 }
