@@ -1,13 +1,13 @@
 {
   "version": 1,
   "group": "total",
-  "generatedAt": "2026-12-30T21:47:58.478Z",
+  "generatedAt": "2027-01-01T13:48:36.850Z",
   "checks": [
     {
       "carrier": "Total",
-      "checkedAt": "2026-12-30T21:47:58.478Z",
+      "checkedAt": "2027-01-01T13:48:36.850Z",
       "status": "checked",
-      "note": "Four single-line standard plan tiers reviewed; current $20 BYO promotion excluded from base prices. Compare live production plan IDs; separate feed pending importer integration."
+      "note": "Four standard single-line Auto Pay rates and first payments reconfirmed; $20 BYO promotion excluded."
     }
   ],
   "rates": [
@@ -24,7 +24,7 @@
       "taxesIncluded": 1,
       "pricingId": "Total-Total-Starter:1:standard",
       "priceEligibility": "Requires Auto Pay. First month $40 for one line. Unlimited 5G; Canada and Mexico roaming included.",
-      "observedAt": "2026-12-30T21:47:58.478Z",
+      "observedAt": "2027-01-01T13:48:36.850Z",
       "source": "https://www.totalwireless.com/m/plans/smartphone",
       "evidence": "Official carrier plan selection lists unlimited service on one line at $35 per month with Auto Pay and $40 for the first month. The standard recurring price is distinct from first payment.",
       "fields": {
@@ -46,7 +46,7 @@
       "taxesIncluded": 1,
       "pricingId": "Total-Total-Max-5G-BYO:1:standard",
       "priceEligibility": "New customers bringing a compatible phone (Auto Pay); contact Total Wireless for multiple BYO lines.",
-      "observedAt": "2026-12-30T21:47:58.478Z",
+      "observedAt": "2027-01-01T13:48:36.850Z",
       "source": "https://www.totalwireless.com/content/value/totalwireless/en/plans.html",
       "evidence": "Official comparison table shows $25 with Auto Pay for one BYO line; the separate official broadband disclosure lists $30 undiscounted, and the BYO promotion page confirms $30 first payment. The $20 promotional recurring price is excluded.",
       "fields": {
@@ -68,7 +68,7 @@
       "taxesIncluded": 1,
       "pricingId": "Total-Total-Max-5G:1:standard",
       "priceEligibility": "Requires Auto Pay. First month $55 for one line. 5G Ultra Wideband; hotspot up to 5 Mbps; roaming in 140+ countries.",
-      "observedAt": "2026-12-30T21:47:58.478Z",
+      "observedAt": "2027-01-01T13:48:36.850Z",
       "source": "https://www.totalwireless.com/content/value/totalwireless/en/home.html",
       "evidence": "Official carrier plan selection lists unlimited service on one line at $50 per month with Auto Pay and $55 for the first month. The standard recurring price is distinct from first payment.",
       "fields": {
@@ -90,7 +90,7 @@
       "taxesIncluded": 1,
       "pricingId": "Total-Total-All-Access:1:standard",
       "priceEligibility": "Requires Auto Pay. First month $65 for one line. 5G Ultra Wideband; hotspot up to 10 Mbps; roaming in 140+ countries; Disney+ included subject to terms.",
-      "observedAt": "2026-12-30T21:47:58.478Z",
+      "observedAt": "2027-01-01T13:48:36.850Z",
       "source": "https://www.totalwireless.com/m/plans/smartphone",
       "evidence": "Official carrier plan selection lists unlimited service on one line at $60 per month with Auto Pay and $65 for the first month. The standard recurring price is distinct from first payment.",
       "fields": {
