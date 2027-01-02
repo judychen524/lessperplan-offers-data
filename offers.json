@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-02T01:51:54.335Z",
+  "generatedAt": "2027-01-02T02:21:12.644Z",
   "checks": [
     {
       "carrier": "US",
@@ -109,7 +109,7 @@
       "durationMonths": 1,
       "billingMonths": 1,
       "renewalCents": null,
-      "renewalMonths": 1,
+      "renewalMonths": null,
       "eligibility": "New customers transferring an eligible number on Warp or Dark Star; 30 GB data and 5 GB hotspot. AutoPay required; defaults to monthly Unlimited Premium unless changed before trial ends. Cannot combine with the 3-month offer. Physical SIM may cost extra; confirm renewal price at signup.",
       "source": "https://www.usmobile.com/help/docs/getting-started/new-customer-offers",
       "verifiedAt": "2027-01-02T01:51:54.335Z",
