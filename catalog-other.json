@@ -1,31 +1,31 @@
 {
   "version": 1,
   "group": "other",
-  "generatedAt": "2026-12-29T04:43:09.349Z",
+  "generatedAt": "2027-01-02T01:48:58.841Z",
   "checks": [
     {
       "carrier": "Cricket",
-      "checkedAt": "2026-12-29T04:43:09.349Z",
+      "checkedAt": "2027-01-02T01:48:58.841Z",
       "status": "partial",
-      "note": "Advertised plan has new-line and AutoPay conditions not matched to the current catalog identity."
+      "note": "Select Unlimited $40 nonintroductory label; $35 Auto Pay advertised for new lines only, condition absent from identity. No rate published."
     },
     {
       "carrier": "Metro",
-      "checkedAt": null,
-      "status": "unavailable",
-      "note": "Initial rate reconciliation not completed; next daily run will check exact BYOD and AutoPay terms."
+      "checkedAt": "2027-01-02T01:48:58.841Z",
+      "status": "partial",
+      "note": "BYOD label $30, ongoing $25 with AutoPay; current new-customer $15 first-month offer differs from catalog first payment; new-line conditions unresolved. No rate published."
     },
     {
       "carrier": "Straight",
-      "checkedAt": "2026-12-29T04:43:09.349Z",
+      "checkedAt": "2027-01-02T01:48:58.841Z",
       "status": "checked",
-      "note": "Standard Bronze rate located; no unrelated terms asserted."
+      "note": "Bronze 10 GB $35 per 30 days; temporary Auto Pay discount excluded."
     },
     {
       "carrier": "Fi",
-      "checkedAt": "2026-12-29T04:43:09.349Z",
+      "checkedAt": "2027-01-02T01:48:58.841Z",
       "status": "checked",
-      "note": "Three standard single-line monthly rates located; promotions excluded."
+      "note": "Three standard single-line monthly rates confirmed, before taxes; Pixel promotions excluded."
     }
   ],
   "rates": [
@@ -42,9 +42,9 @@
       "priceEligibility": null,
       "requirement": null,
       "taxesIncluded": 0,
-      "observedAt": "2026-12-29T04:43:09.349Z",
-      "source": "https://fi.google.com/about",
-      "evidence": "Official Google Fi plan comparison lists this unlimited tier at $35 per month for one line before taxes, excluding promotional offers.",
+      "observedAt": "2027-01-02T01:48:58.841Z",
+      "source": "https://fi.google.com/about/plans",
+      "evidence": "Google Fi lists Unlimited Essentials at $35 per month for one line, excluding taxes and government fees; high-speed data allowance is 30 GB and the separate Pixel promotion is excluded.",
       "fields": {
         "regular_cycle_cents": 3500
       }
@@ -62,9 +62,9 @@
       "priceEligibility": null,
       "requirement": null,
       "taxesIncluded": 0,
-      "observedAt": "2026-12-29T04:43:09.349Z",
-      "source": "https://fi.google.com/about",
-      "evidence": "Official Google Fi plan comparison lists this unlimited tier at $65 per month for one line before taxes, excluding promotional offers.",
+      "observedAt": "2027-01-02T01:48:58.841Z",
+      "source": "https://fi.google.com/about/plans",
+      "evidence": "Google Fi lists Unlimited Premium at $65 per month for one line, excluding taxes and government fees; high-speed data allowance is 100 GB and the separate Pixel promotion is excluded.",
       "fields": {
         "regular_cycle_cents": 6500
       }
@@ -82,9 +82,9 @@
       "priceEligibility": null,
       "requirement": null,
       "taxesIncluded": 0,
-      "observedAt": "2026-12-29T04:43:09.349Z",
-      "source": "https://fi.google.com/about",
-      "evidence": "Official Google Fi plan comparison lists this unlimited tier at $50 per month for one line before taxes, excluding promotional offers.",
+      "observedAt": "2027-01-02T01:48:58.841Z",
+      "source": "https://fi.google.com/about/plans",
+      "evidence": "Google Fi lists Unlimited Standard at $50 per month for one line, excluding taxes and government fees; high-speed data allowance is 50 GB and the separate Pixel promotion is excluded.",
       "fields": {
         "regular_cycle_cents": 5000
       }
@@ -102,9 +102,9 @@
       "priceEligibility": null,
       "requirement": null,
       "taxesIncluded": null,
-      "observedAt": "2026-12-29T04:43:09.349Z",
+      "observedAt": "2027-01-02T01:48:58.841Z",
       "source": "https://www.straighttalk.com/all-plans/bronze-unlimited-no-contract",
-      "evidence": "Official Bronze single-line plan lists the regular $35 price for 30 days with 10 GB high-speed data, separate from promotional pricing.",
+      "evidence": "Straight Talk's Bronze 10 GB single-line plan lists $35 for 30 days, with 10 GB high-speed data; the $34 Auto Pay price for the first three months is excluded.",
       "fields": {
         "regular_cycle_cents": 3500
       }
